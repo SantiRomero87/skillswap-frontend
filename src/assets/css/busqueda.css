@@ -1,0 +1,71 @@
+/* Contenedor de la cuadrícula de resultados */
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding-bottom: 3rem;
+}
+
+/* Tarjeta de habilidad individual */
+.skill-card-result {
+    border: 1px solid #ecf0f1;
+    padding: 1.5rem;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skill-card-result:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Etiquetas y textos dentro de la tarjeta */
+.skill-category {
+    color: #1abc9c;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.skill-title {
+    margin-top: 0;
+    color: #2c3e50;
+    font-size: 1.25rem;
+}
+
+.skill-description {
+    color: #7f8c8d;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.skill-owner {
+    font-size: 0.85rem;
+    color: #95a5a6;
+    margin-top: auto;
+}
+
+/* Botón de acción */
+.btn-propose {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 1.2rem;
+    background-color: #1abc9c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-propose:hover {
+    background-color: #16a085;
+}

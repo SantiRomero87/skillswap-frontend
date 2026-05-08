@@ -1,0 +1,92 @@
+/* Contenedor Principal */
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Cabecera */
+.dashboard-header {
+    margin-bottom: 2rem;
+    text-align: left; /* Asegura alineación a la izquierda */
+}
+
+/* Layout de Columnas */
+.dashboard-grid {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    align-items: flex-start; /* Evita que las columnas se estiren raro */
+}
+
+.dashboard-column {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Arreglo específico para el título y el botón */
+.column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    width: 100%; /* Ocupa todo el ancho de la columna */
+}
+
+.column-header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    white-space: nowrap; /* Evita que el título se parta */
+}
+
+/* Estilo para el botón para que no herede cosas de main.css */
+.dashboard-column .btn-primary {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    background-color: #1abc9c;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    border: none;
+}
+
+/* Tarjetas */
+.skill-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-left: 5px solid #1abc9c;
+}
+
+/* Botón específico para el Dashboard para que no sea gigante */
+.btn-dashboard {
+    display: inline-block !important; /* Forzamos que no ocupe todo el ancho */
+    width: auto !important;           /* Forzamos ancho automático */
+    padding: 8px 16px !important;
+    background-color: #1abc9c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    border: none;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.btn-dashboard:hover {
+    background-color: #16a085;
+}
+
+/* El contenedor del título y botón */
+.column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f8f9fa;
+    padding-bottom: 10px;
+}

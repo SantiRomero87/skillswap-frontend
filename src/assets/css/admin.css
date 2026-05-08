@@ -1,0 +1,128 @@
+/* Secciones del panel admin */
+.admin-section {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+}
+
+.admin-section h2 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 0.5rem;
+}
+
+/* Tablas responsivas */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-table th, .admin-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.admin-table th {
+    background-color: #f4f7f6;
+    color: #34495e;
+    font-weight: bold;
+}
+
+.admin-table tr:hover {
+    background-color: #fafafa;
+}
+
+/* Etiquetas (Badges) para los roles */
+.badge {
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.badge-user {
+    background-color: #3498db;
+    color: white;
+}
+
+/* Botones de acción pequeños */
+.btn-small {
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: white;
+    margin-right: 0.5rem;
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+}
+
+.btn-danger:hover {
+    background-color: #c0392b;
+}
+
+.btn-warning {
+    background-color: #f39c12;
+}
+
+.btn-warning:hover {
+    background-color: #d68910;
+}
+/* Centrado y ancho del panel */
+.admin-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dashboard-container {
+    padding: 2rem;
+    min-height: 80vh;
+}
+
+/* Mejora de la tabla */
+.admin-table th {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.badge {
+    display: inline-block;
+    min-width: 70px;
+    text-align: center;
+}
+.btn-small-primary {
+    background-color: #3498db;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    margin-right: 5px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+.btn-small-danger {
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+.btn-small-primary:hover { background-color: #2980b9; }
+.btn-small-danger:hover { background-color: #c0392b; }

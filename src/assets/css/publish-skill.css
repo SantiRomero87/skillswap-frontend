@@ -1,0 +1,20 @@
+ .dashboard-container {
+            max-width: 800px;
+            margin: 2rem auto;
+            width: 100%;
+        }
+        textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            resize: vertical; /* Permite al usuario hacer más grande la caja solo hacia abajo */
+            min-height: 120px;
+        }
+        select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: white;
+        }

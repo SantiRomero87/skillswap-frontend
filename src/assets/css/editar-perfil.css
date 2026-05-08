@@ -1,0 +1,72 @@
+ /* Contenedor principal con clase única para evitar conflictos */
+.seccion-editar-perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+
+.tarjeta-edicion {
+    background: white;
+    width: 100%;
+    max-width: 500px; /* Tamaño controlado */
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Foto de Perfil */
+.contenedor-foto-perfil {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.foto-vista-previa {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #f8f9fa;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.boton-cambiar-foto {
+    background: #edf2f7;
+    border: 1px solid #cbd5e0;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+/* BOTONES: Aquí arreglamos el tamaño */
+.fila-botones-perfil {
+    display: flex;
+    gap: 15px;
+    margin-top: 2.5rem;
+}
+
+/* Forzamos que los botones ignoren el width 100% de forms.css */
+.fila-botones-perfil .btn-guardar-perfil, 
+.fila-botones-perfil .btn-cancelar-perfil {
+    flex: 1 !important; /* Misma proporción para ambos */
+    width: auto !important; 
+    margin: 0 !important;
+    padding: 12px !important;
+    font-weight: bold !important;
+    border-radius: 8px !important;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-guardar-perfil {
+    background-color: #18bc9c !important;
+    color: white !important;
+}
+
+.btn-cancelar-perfil {
+    background-color: #e74c3c !important;
+    color: white !important;
+}

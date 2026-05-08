@@ -1,0 +1,132 @@
+/* --- SECCIÓN HERO --- */
+.hero {
+    background: linear-gradient(135deg, #2c3e50, #3498db);
+    color: white;
+    padding: 4rem 2rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: #e0e0e0;
+}
+
+/* Buscador */
+.search-bar {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.btn-search {
+    padding: 0.75rem 1.5rem;
+    background-color: #18bc9c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-search:hover {
+    background-color: #128f76;
+}
+
+/* --- SECCIÓN DE HABILIDADES --- */
+.skills-section {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.skills-section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #2c3e50;
+}
+
+/* Cuadrícula Responsive */
+.skills-grid {
+    display: grid;
+    /* Esto hace que pasen de 1 columna en móvil a 3 en ordenador: */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* Tarjetas */
+.skill-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 1px solid #eaeaea;
+    transition: transform 0.2s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.1);
+}
+
+.skill-category {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #18bc9c;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.skill-card h3 {
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.skill-card p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
+
+.exchange-for {
+    background-color: #f4f7f6;
+    padding: 0.5rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    margin-bottom: 1rem !important;
+}
+
+.btn-outline {
+    width: 100%;
+    padding: 0.5rem;
+    background: transparent;
+    color: #2c3e50;
+    border: 1px solid #2c3e50;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-outline:hover {
+    background: #2c3e50;
+    color: white;
+}

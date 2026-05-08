@@ -1,0 +1,75 @@
+/* Contenedor del perfil */
+.profile-container {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Tarjeta superior de información del usuario */
+.profile-header-card {
+    background: white;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+/* Círculo para el Avatar */
+.profile-avatar {
+    width: 100px;
+    height: 100px;
+    background-color: #3498db;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* Información al lado del avatar */
+.profile-info h1 {
+    margin-bottom: 0.2rem;
+    color: #2c3e50;
+}
+
+.profile-email {
+    color: #7f8c8d;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.profile-bio {
+    color: #34495e;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+/* Separación entre secciones de "Mis habilidades" y "Mis solicitudes" */
+.profile-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.profile-sections h2 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 0.5rem;
+}
+
+/* Responsive: si la pantalla es muy pequeña, poner el avatar arriba */
+@media (max-width: 600px) {
+    .profile-header-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}
